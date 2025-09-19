@@ -1,0 +1,11 @@
+version: "3"
+
+services:
+    telegram_bot_docker_tmpl:
+        container_name: TelegramBotDockerTmpl
+        image: telegram_bot_docker_tmpl
+        build: .
+
+        ports:
+            - "443:443"
+        restart: on-failure
